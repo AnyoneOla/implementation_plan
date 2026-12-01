@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backend Engineer → AI/GenAI Engineer: 12-Week Plan to 25–45 LPA</title>
+<style>
+:root{--bg:#fbfaf7;--panel:#ffffff;--ink:#1d1d1b;--quiet:#5f5d57;--rule:#e4e1d8;--accent:#2563c9;--accent-soft:#e6eefb;--axis:#8c897f;--code:#f1efe9;--good:#1f7a4d}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--panel:#1e1e1b;--ink:#ecebe6;--quiet:#a7a59d;--rule:#34332e;--accent:#6aa0f0;--accent-soft:#1f2a3d;--axis:#7d7a71;--code:#2a2925;--good:#5cc08c}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1240px;margin:0 auto;gap:40px;padding:32px 24px 80px}
+nav{position:sticky;top:24px;align-self:start;max-height:calc(100vh - 48px);overflow:auto;font-size:14px}
+nav .label{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--quiet);margin:0 0 8px}
+nav ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule)}
+nav li a{display:block;padding:6px 12px;color:var(--quiet);text-decoration:none;border-left:2px solid transparent;margin-left:-2px;line-height:1.35}
+nav li a:hover,nav li a.active{color:var(--ink);border-left-color:var(--accent)}
+nav .tools{margin-top:20px;display:flex;flex-direction:column;gap:8px}
+nav button{font:inherit;font-size:13px;padding:7px 10px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:6px;cursor:pointer;text-align:left}
+nav button:hover{border-color:var(--accent)}
+main{max-width:860px}
+h1{font-size:32px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.byline{color:var(--quiet);margin:0 0 28px;font-size:14px}
+h2{font-size:23px;line-height:1.3;margin:48px 0 12px;padding-top:20px;border-top:1px solid var(--rule)}
+h3{font-size:18px;margin:28px 0 8px}
+p,ul,ol{margin:0 0 14px}
+ul{padding-left:22px}
+li{margin:4px 0}
+a{color:var(--accent)}
+strong{font-weight:650}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.9em}
+blockquote{margin:12px 0 18px;padding:12px 16px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 6px 6px 0}
+blockquote p{margin:0 0 8px}blockquote p:last-child{margin:0}
+.tw{overflow-x:auto;margin:8px 0 20px;border:1px solid var(--rule);border-radius:8px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+tr:last-child td{border-bottom:none}
+th{font-weight:650;background:var(--code);white-space:nowrap}
+table.learn td:first-child{white-space:nowrap;font-weight:600}
+td.edit{background:var(--accent-soft);min-width:70px;outline:none;cursor:text}
+td.edit:focus{box-shadow:inset 0 0 0 2px var(--accent)}
+table.learn td.edit{text-align:center;font-weight:650;font-size:16px;min-width:64px;width:64px}
+li.task{list-style:none;margin-left:-22px;padding-left:30px;position:relative}
+li.task input{position:absolute;left:0;top:4px;margin:0;width:17px;height:17px;accent-color:var(--good);cursor:pointer}
+li.task.done{color:var(--quiet)}
+li.task.done strong{text-decoration:line-through}
+.roadmap{margin:16px 0 8px;padding:12px;border:1px solid var(--rule);border-radius:8px;background:var(--panel)}
+.roadmap{overflow-x:auto}.roadmap svg{width:100%;min-width:620px;height:auto;display:block}
+.roadmap figcaption{font-size:12.5px;color:var(--quiet);text-align:center;margin-top:4px}
+svg .ink{fill:var(--ink)}svg .quiet{fill:var(--quiet)}
+svg .band{fill:none;stroke:var(--axis);stroke-width:1.25}
+svg .band.main{fill:var(--accent);fill-opacity:.12;stroke:var(--accent);stroke-width:2}
+svg .axis{stroke:var(--axis);stroke-width:1.25}
+svg .gate{fill:var(--quiet)}svg .gate.main{fill:var(--accent)}
+.progress{height:6px;background:var(--rule);border-radius:3px;overflow:hidden;margin:6px 0 2px}
+.progress div{height:100%;background:var(--good);width:0;transition:width .3s}
+.ptext{font-size:12.5px;color:var(--quiet)}
+.note{font-size:13px;color:var(--quiet);margin-top:40px;border-top:1px solid var(--rule);padding-top:12px}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr);padding:20px 16px 60px;gap:0}nav{position:static;max-height:none;margin-bottom:12px;padding:14px;border:1px solid var(--rule);border-radius:8px;background:var(--panel)}h1{font-size:26px}}
+@media print{nav{display:none}.layout{display:block;padding:0}body{background:#fff;color:#000}h2{break-after:avoid}.tw,.roadmap{break-inside:avoid}td.edit{background:none}}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav aria-label="Contents">
+  <p class="label">Contents</p>
+  <ol><li><a href="#the-verdict-go-for-ai-genai-engineer-with-data-scientist-roles-as-a-secondary-target">The verdict: go for AI / GenAI Engineer, with Data Scientist roles as a secondary target</a></li><li><a href="#where-2545-lpa-is-paid-target-companies-by-tier">Where 25–45 LPA is paid: target companies by tier</a></li><li><a href="#what-current-job-postings-ask-for-and-where-you-stand">What current job postings ask for, and where you stand</a></li><li><a href="#how-the-interviews-run-46-rounds-built-from-the-same-six-blocks">How the interviews run: 4–6 rounds built from the same six blocks</a></li><li><a href="#the-12-week-plan-dec-1-to-feb-21-at-about-24-hours-a-week">The 12-week plan: Dec 1 to Feb 21, at about 24 hours a week</a></li><li><a href="#portfolio-two-llm-projects-that-prove-production-skill">Portfolio: two LLM projects that prove production skill</a></li><li><a href="#getting-interviews-and-negotiating-from-18-to-3540">Getting interviews, and negotiating from 18 to 35–40</a></li><li><a href="#outreach-playbook-how-to-reach-companies-and-when">Outreach playbook: how to reach companies, and when</a></li><li><a href="#weekly-learning-plan-with-resources-and-self-scores">Weekly learning plan with resources and self-scores</a></li><li><a href="#resources-and-weekly-scorecard">Resources and weekly scorecard</a></li><li><a href="#sources">Sources</a></li></ol>
+  <div class="tools">
+    <div><span class="ptext">Plan tasks done: <b id="pcount">0</b></span><div class="progress"><div id="pbar"></div></div></div>
+    <button type="button" onclick="window.print()">Print / save as PDF</button>
+    <button type="button" id="reset">Clear my ticks and scores</button>
+  </div>
+</nav>
+<main>
+<h1>Backend Engineer → AI/GenAI Engineer: 12-Week Plan to 25–45 LPA</h1>
+<p class="byline">Prepared for Jeet · Nov 30, 2026</p>
+
+<h2 id="the-verdict-go-for-ai-genai-engineer-with-data-scientist-roles-as-a-secondary-target">The verdict: go for AI / GenAI Engineer, with Data Scientist roles as a secondary target</h2>
+<p>Your profile is 4 years in total: about 3.5 years at Accenture (Unity and C# for VR, then React, then Python agentic AI) and your current Python backend role (FastAPI, PostgreSQL, Redis, RabbitMQ, AWS, vLLM) at 18 LPA. Courses: Stanford ML, the DeepLearning.AI Deep Learning Specialization, GANs, TensorFlow and the DeepLearning.AI RAG course. Self-study: LLM internals, attention variants, GPUs and inference optimization.</p>
+<p><strong>Pitch yourself as an AI Engineer who builds and serves LLM systems in production.</strong> Your vLLM, agentic and backend work count as real experience in that role. For a pure Data Scientist role, they would be treated as a career switch.</p>
+<p><strong>On the number:</strong> the floor is 25–30 LPA (a 40–65% jump from 18) and the stretch goal is 35–45 LPA. For GenAI engineers with 2–4 years, Instahyre's 2026 band is ₹26–45 LPA (<a target="_blank" rel="noopener" href="https://resources.instahyre.com/?p=6997">source</a>), so your floor sits squarely inside it. Don't accept below 25. Push for 35+ at AI startups (Sarvam, Krutrim), GCCs (Goldman, JPMC, Walmart) and top unicorns (CRED, Zepto, Razorpay), using competing offers.</p>
+<p><strong>Biggest gaps:</strong> statistics and A/B testing, analytical SQL, classical ML depth for interviews, PyTorch (most teams use it over TensorFlow), RAG evaluation, and ML system design.</p>
+<p><strong>Time budget:</strong> weekdays are about 2.5 hours (1 hour in the morning before work, 1.5 hours at night after family calls). Weekends are about 6 hours a day. That's roughly 24 hours a week.</p>
+<h2 id="where-2545-lpa-is-paid-target-companies-by-tier">Where 25–45 LPA is paid: target companies by tier</h2>
+<p>Indian product unicorns and GCCs pay 35–40 LPA at mid level. IT services generally cannot, so leave them out of your search. The ranges below are Instahyre's 2026 directional bands for total compensation at mid level (about 3–5 years) (<a target="_blank" rel="noopener" href="https://resources.instahyre.com/blog/data-scientist-salary-in-india/">DS guide</a>, <a target="_blank" rel="noopener" href="https://resources.instahyre.com/?p=6997">AI/ML guide</a>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Example companies</th>
+<th>Mid-level band (LPA)</th>
+<th>Fit for you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Indian product / unicorns</td>
+<td>CRED, Zepto, Razorpay, PhonePe, Flipkart, Swiggy, Meesho</td>
+<td>28–60</td>
+<td><strong>Primary.</strong> Fast loops and they value engineering</td>
+</tr>
+<tr>
+<td>GCCs (banks, retail, SaaS)</td>
+<td>Goldman Sachs, JPMC, Walmart, Amex, Target, Salesforce, ServiceNow</td>
+<td>26–65</td>
+<td><strong>Primary.</strong> Steady hiring and good base pay</td>
+</tr>
+<tr>
+<td>Indian AI startups</td>
+<td>Sarvam AI, Krutrim, Yellow.ai, Glance AI, Skit.ai</td>
+<td>25–65 + ESOP</td>
+<td><strong>Primary for GenAI roles.</strong> Backend + LLM skills fit well</td>
+</tr>
+<tr>
+<td>FAANG / top product</td>
+<td>Google, Microsoft, Amazon (Applied Scientist), Uber, Adobe</td>
+<td>52–95</td>
+<td>Stretch. Harder bar, but it clears your target easily</td>
+</tr>
+<tr>
+<td>IT services / consulting</td>
+<td>TCS, Infosys, Accenture, Deloitte AI, Fractal</td>
+<td>10–35</td>
+<td>Avoid. Most bands top out below your target</td>
+</tr>
+</tbody>
+</table></div>
+<p>Role titles to search on Naukri, LinkedIn, Instahyre and Hirist: <em>ML Engineer, AI Engineer, GenAI Engineer, Applied Scientist, Data Scientist II / Senior Data Scientist, MLOps Engineer, Data Science Engineer.</em></p>
+<p>Treat these figures as rough ranges, not guaranteed offers. Confirm them against Levels.fyi and AmbitionBox for each company before you negotiate.</p>
+<h2 id="what-current-job-postings-ask-for-and-where-you-stand">What current job postings ask for, and where you stand</h2>
+<p>Bengaluru postings from 2026 keep asking for the same core skills: Python and SQL, statistics and ML fundamentals, experimentation, production deployment, and increasingly LLMs, RAG and agents. As a backend engineer, you already cover roughly a third of that list.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Skill asked for</th>
+<th>Seen in (examples)</th>
+<th>You today</th>
+<th>Gap to close</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python, pandas, NumPy, OOP</td>
+<td><a target="_blank" rel="noopener" href="https://jobs.b.capital/companies/hypersonix-2/jobs/65717191-senior-data-scientist-ml">Hypersonix</a>, <a target="_blank" rel="noopener" href="https://jobs.techstars.com/companies/hackajob/jobs/77395433-data-scientist">Polytope</a></td>
+<td>Strong</td>
+<td>Pandas and NumPy fluency</td>
+</tr>
+<tr>
+<td>Advanced SQL (window functions, CTEs, cohorts)</td>
+<td><a target="_blank" rel="noopener" href="https://www.hirist.tech/j/data-science-engineer-1676600">Talview</a>, <a target="_blank" rel="noopener" href="https://jobs.madrona.com/companies/commerceiq/jobs/87305642-data-scientist-i">CommerceIQ</a></td>
+<td>Medium</td>
+<td>Analytical SQL, not just CRUD</td>
+</tr>
+<tr>
+<td>Statistics, hypothesis testing, A/B tests</td>
+<td><a target="_blank" rel="noopener" href="https://jobs.lever.co/jiostar/da4187ba-e0db-4698-9992-18d5a338b3d9">JioStar</a>, <a target="_blank" rel="noopener" href="https://getmereferred.com/in/job-listing/data-scientist-methodhub-inkabengaluru-2-to-5-years-experience-58bf2d26-d66e-403f-a2ae-9b6e445cf5c7">MethodHub</a></td>
+<td>Weak</td>
+<td><strong>Biggest gap.</strong> Probability, tests, power, causal basics</td>
+</tr>
+<tr>
+<td>Classical ML (regression, trees, boosting, clustering)</td>
+<td>Most postings</td>
+<td>Course-level</td>
+<td>Depth: derivations, trade-offs, evaluation</td>
+</tr>
+<tr>
+<td>Deep learning, transformers, embeddings</td>
+<td><a target="_blank" rel="noopener" href="https://jobs.accel.com/companies/6sense/jobs/80424189-sr-data-scientist">6sense</a>, <a target="_blank" rel="noopener" href="https://jobs.accel.com/companies/freshworks/jobs/71951283-senior-data-scientist">Freshworks</a></td>
+<td>Course-level</td>
+<td>Working knowledge plus one project</td>
+</tr>
+<tr>
+<td>LLMs, RAG, agents, evaluation</td>
+<td><a target="_blank" rel="noopener" href="https://www.hirist.tech/j/data-scientist-llm-rag-1676624?jobPos=3">Crescendo (GenAI DS)</a>, <a target="_blank" rel="noopener" href="https://jobs.khoslaventures.com/companies/sarvam-ai-2/jobs/75920665-data-scientist-evaluations-chanakya">Sarvam AI</a></td>
+<td>Likely basic</td>
+<td><strong>High-value gap.</strong> Build one production-grade system</td>
+</tr>
+<tr>
+<td>MLOps (MLflow, SageMaker/Vertex, CI/CD)</td>
+<td><a target="_blank" rel="noopener" href="https://jobs.b.capital/companies/hypersonix-2/jobs/65717191-senior-data-scientist-ml">Hypersonix</a>, <a target="_blank" rel="noopener" href="https://jobs.notablecap.com/companies/6sense/jobs/80424189-sr-data-scientist">6sense</a></td>
+<td>Strong base</td>
+<td>Map your DevOps skills onto ML tooling</td>
+</tr>
+<tr>
+<td>Spark / PySpark, large data</td>
+<td><a target="_blank" rel="noopener" href="https://akaike.keka.com/careers/jobdetails/26215">Akaike</a>, <a target="_blank" rel="noopener" href="https://jobs.madrona.com/companies/commerceiq/jobs/87305642-data-scientist-i">CommerceIQ</a></td>
+<td>Varies</td>
+<td>Learn the basics; it's rarely the deciding factor</td>
+</tr>
+<tr>
+<td>Turning business problems into ML, talking to stakeholders</td>
+<td>Nearly all</td>
+<td>Medium</td>
+<td>Case-study practice</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two patterns stand out. Postings increasingly ask for people who have deployed models in production, not just built notebooks, and that's your edge. And postings labelled "Data Scientist with GenAI" now routinely list RAG, agents and prompt engineering next to classical ML.</p>
+<h2 id="how-the-interviews-run-46-rounds-built-from-the-same-six-blocks">How the interviews run: 4–6 rounds built from the same six blocks</h2>
+<p>Loops at Indian product companies are built from a small set of round types. Prepare for each type once and you're covered almost everywhere.</p>
+<p><strong>What real loops looked like:</strong></p>
+<ul>
+<li><strong>Flipkart, Data Scientist 2</strong> (referral, off-campus): a 30-minute screen with a research director on past work; a one-hour math-modelling depth round (deriving the logistic regression loss, cross-entropy, regularization, ROC/PR-AUC, calibration, class imbalance); a one-hour DS depth round to design a credit-risk model for a new EMI feature with no existing user data; a two-hour hands-on fraud-detection coding round, from loading the data to inference; then hiring-manager rounds on LLM fine-tuning (DPO/PPO) and on dynamic pricing (<a target="_blank" rel="noopener" href="https://leetcode.com/discuss/post/6740402/flipkart-data-scientist-2-interview-by-a-is2i/">LeetCode write-up</a>).</li>
+<li><strong>Flipkart DS</strong>, as most candidates describe it: four rounds. ML breadth, then a case study, then a hands-on modelling task, then the hiring manager (<a target="_blank" rel="noopener" href="https://www.interviewquery.com/guides/flipkart-data-scientist">Interview Query</a>).</li>
+<li><strong>Swiggy DS</strong>: a data science round, an engineering round (Python coding), a product and analytics round, then the hiring manager (<a target="_blank" rel="noopener" href="https://www.glassdoor.com/Interview/Swiggy-Interview-E952680-RVW25694400.htm">Glassdoor</a>).</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Round type</th>
+<th>What they test</th>
+<th>How to prepare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Screen / past work</td>
+<td>Can you tell a clear impact story about your work?</td>
+<td>Three STAR stories, at least one ML or data story</td>
+</tr>
+<tr>
+<td>ML fundamentals and math</td>
+<td>Derivations, bias–variance, regularization, metrics, trees vs boosting</td>
+<td>Derive by hand: linear and logistic regression, gradient descent, cross-entropy</td>
+</tr>
+<tr>
+<td>Statistics and experimentation</td>
+<td>Probability puzzles, hypothesis tests, p-values, power, A/B pitfalls</td>
+<td>50 practice problems plus 5 full A/B-test case write-ups</td>
+</tr>
+<tr>
+<td>Coding (DSA + pandas/SQL)</td>
+<td>LeetCode medium; SQL window functions; a take-home or live modelling task</td>
+<td>60 LeetCode mediums, 50 SQL problems, 3 timed end-to-end notebooks</td>
+</tr>
+<tr>
+<td>ML system design / case study</td>
+<td>Turning a vague business problem into data, features, model, metrics, deployment and monitoring</td>
+<td>8 practice designs: ranking, fraud, ETA, pricing, churn, search, RAG assistant, recommendations</td>
+</tr>
+<tr>
+<td>GenAI depth (AI/ML Engineer roles)</td>
+<td>RAG design, chunking, retrieval evaluation, hallucination, fine-tuning (LoRA, DPO), cost and latency</td>
+<td>Your RAG project plus written answers to the 30 most common questions</td>
+</tr>
+<tr>
+<td>Hiring manager / culture</td>
+<td>Ownership, ambiguity, why the switch</td>
+<td>A crisp story: "backend engineer who ships ML to production"</td>
+</tr>
+</tbody>
+</table></div>
+<p>The case and system design rounds are usually what decide your level, and so your band. That's where your backend background earns the most, so invest the most there.</p>
+<h2 id="the-12-week-plan-dec-1-to-feb-21-at-about-24-hours-a-week">The 12-week plan: Dec 1 to Feb 21, at about 24 hours a week</h2>
+<p><strong>Daily rhythm.</strong> Mornings, 1 hour: 2 LeetCode or SQL problems, or theory revision. Nights, 1.5 hours: the week's main topic. Weekends, 6 hours a day: project building. Applications start in week 5.</p>
+<figure class="roadmap"><svg viewBox="0 0 760 290" role="img" aria-label="12-week roadmap: 4 phases, 3 gates"><text x="24" y="34" font-size="15" font-weight="600" class="ink" text-anchor="start">Applications start in week 5; offers close by week 12</text><rect x="24" y="60" width="169" height="124" rx="8" class="band"/><text x="108.5" y="88" font-size="15" font-weight="600" class="ink" text-anchor="middle">Foundations</text><text x="108.5" y="108" font-size="11.5" font-weight="400" class="quiet" text-anchor="middle">Wk 1-3 · Dec 1-21</text><text x="108.5" y="138" font-size="13" font-weight="400" class="ink" text-anchor="middle">Stats, ML math, SQL</text><text x="108.5" y="158" font-size="13" font-weight="400" class="ink" text-anchor="middle">A/B testing</text><rect x="205" y="60" width="169" height="124" rx="8" class="band"/><text x="289.5" y="88" font-size="15" font-weight="600" class="ink" text-anchor="middle">Build + apply</text><text x="289.5" y="108" font-size="11.5" font-weight="400" class="quiet" text-anchor="middle">Wk 4-7 · Dec 22-Jan 18</text><text x="289.5" y="138" font-size="13" font-weight="400" class="ink" text-anchor="middle">2 deployed projects</text><text x="289.5" y="158" font-size="13" font-weight="400" class="ink" text-anchor="middle">Apply from week 5</text><rect x="386" y="60" width="169" height="124" rx="8" class="band"/><text x="470.5" y="88" font-size="15" font-weight="600" class="ink" text-anchor="middle">Interview</text><text x="470.5" y="108" font-size="11.5" font-weight="400" class="quiet" text-anchor="middle">Wk 8-10 · Jan 19-Feb 8</text><text x="470.5" y="138" font-size="13" font-weight="400" class="ink" text-anchor="middle">Mocks, ML design</text><text x="470.5" y="158" font-size="13" font-weight="400" class="ink" text-anchor="middle">Top-tier loops</text><rect x="567" y="60" width="169" height="124" rx="8" class="band main"/><text x="651.5" y="88" font-size="15" font-weight="600" class="ink" text-anchor="middle">Close</text><text x="651.5" y="108" font-size="11.5" font-weight="400" class="quiet" text-anchor="middle">Wk 11-12 · Feb 9-21</text><text x="651.5" y="138" font-size="13" font-weight="400" class="ink" text-anchor="middle">Stack offers</text><text x="651.5" y="158" font-size="13" font-weight="400" class="ink" text-anchor="middle">Negotiate fixed pay</text><line x1="24" x2="736" y1="212" y2="212" class="axis"/><path d="M199 204l8 8l-8 8l-8 -8z" class="gate"/><text x="199" y="242" font-size="11.5" font-weight="400" class="quiet" text-anchor="middle">Gate: explain every</text><text x="199" y="258" font-size="11.5" font-weight="400" class="quiet" text-anchor="middle">model and metric</text><path d="M380 204l8 8l-8 8l-8 -8z" class="gate"/><text x="380" y="242" font-size="11.5" font-weight="400" class="quiet" text-anchor="middle">Gate: 2 projects live,</text><text x="380" y="258" font-size="11.5" font-weight="400" class="quiet" text-anchor="middle">applications going out</text><path d="M561 204l8 8l-8 8l-8 -8z" class="gate"/><text x="561" y="242" font-size="11.5" font-weight="400" class="quiet" text-anchor="middle">Gate: final loops</text><text x="561" y="258" font-size="11.5" font-weight="400" class="quiet" text-anchor="middle">scheduled together</text><path d="M728 204l8 8l-8 8l-8 -8z" class="gate main"/><text x="736" y="242" font-size="11.5" font-weight="600" class="ink" text-anchor="end">Offer at 25-45 LPA</text></svg><figcaption>12-week roadmap · 4 phases, 3 gates</figcaption></figure>
+<p>Move to the next phase only after you pass its gate. Interviewing overlaps with building from week 6 onward.</p>
+<h3 id="phase-1-fill-the-gaps-weeks-13-dec-121">Phase 1: Fill the gaps (weeks 1–3, Dec 1–21)</h3>
+<ul>
+<li class="task"><input type="checkbox" data-key="task1" aria-label="Mark done"> <strong>Week 1: Statistics and A/B testing.</strong> Probability, hypothesis tests, p-values, power, A/B pitfalls. Weekend: port one of your vLLM or agentic work stories into a clean resume bullet with metrics.</li>
+<li class="task"><input type="checkbox" data-key="task2" aria-label="Mark done"> <strong>Week 2: Classical ML for interviews, plus PyTorch.</strong> Derive linear and logistic regression and cross-entropy. Cover trees, boosting, metrics and imbalance. Weekend: rewrite a Coursera exercise in PyTorch.</li>
+<li class="task"><input type="checkbox" data-key="task3" aria-label="Mark done"> <strong>Week 3: SQL and LLM internals revision.</strong> 30 window-function and SQL problems. Attention, KV cache, paged attention, batching, quantization and speculative decoding, explained out loud. <strong>Gate:</strong> you can whiteboard how vLLM serves a request.</li>
+</ul>
+<h3 id="phase-2-build-and-apply-weeks-47-dec-22-jan-18">Phase 2: Build and apply (weeks 4–7, Dec 22 – Jan 18)</h3>
+<ul>
+<li class="task"><input type="checkbox" data-key="task4" aria-label="Mark done"> <strong>Weeks 4–5: Project 1, a production RAG / agent system</strong> with hybrid retrieval, reranking, an evaluation harness, and vLLM serving with latency and cost numbers.</li>
+<li class="task"><input type="checkbox" data-key="task5" aria-label="Mark done"> <strong>Week 5: Resume done. 15 applications, mostly through referrals.</strong></li>
+<li class="task"><input type="checkbox" data-key="task6" aria-label="Mark done"> <strong>Weeks 6–7: Project 2, a mini vLLM inference engine</strong> on an open model in PyTorch, with before/after results. Do 4 ML and LLM system design practice runs. Send 15 applications a week.</li>
+</ul>
+<h3 id="phase-3-interview-mode-weeks-810-jan-19-feb-8">Phase 3: Interview mode (weeks 8–10, Jan 19 – Feb 8)</h3>
+<ul>
+<li class="task"><input type="checkbox" data-key="task7" aria-label="Mark done"> <strong>Week 8:</strong> 2 mock interviews a week. GenAI Q&amp;A drill: RAG, fine-tuning, evaluation, hallucination, serving cost.</li>
+<li class="task"><input type="checkbox" data-key="task8" aria-label="Mark done"> <strong>Week 9:</strong> 4 more system designs (RAG assistant, agent platform, recommendations, fraud). Treat early loops as practice.</li>
+<li class="task"><input type="checkbox" data-key="task9" aria-label="Mark done"> <strong>Week 10:</strong> schedule the top-tier loops while you're at peak readiness.</li>
+</ul>
+<h3 id="phase-4-close-weeks-1112-feb-921">Phase 4: Close (weeks 11–12, Feb 9–21)</h3>
+<ul>
+<li class="task"><input type="checkbox" data-key="task10" aria-label="Mark done"> <strong>Week 11:</strong> line up competing offers in the same window.</li>
+<li class="task"><input type="checkbox" data-key="task11" aria-label="Mark done"> <strong>Week 12:</strong> negotiate the fixed base, accept, and plan your notice period.</li>
+</ul>
+<p>If you get no offers by week 12, repeat weeks 8–10 and focus on the rounds where you're failing.</p>
+<h2 id="portfolio-two-llm-projects-that-prove-production-skill">Portfolio: two LLM projects that prove production skill</h2>
+<p>Both projects lean on what you already do every day (FastAPI, Redis, RabbitMQ, AWS, vLLM), so they read as real engineering work, not course work.</p>
+<p><strong>Project 1 (weeks 4–5): a production RAG / agent assistant.</strong></p>
+<ul>
+<li>A domain you can defend, for example Q&amp;A over a large documentation set or regulatory filings.</li>
+<li>Hybrid retrieval (BM25 + embeddings), a reranker, and a comparison of chunking strategies.</li>
+<li>An evaluation harness: a golden question set, recall@k, faithfulness and answer-quality scores (RAGAS or your own), run in CI.</li>
+<li>Served on vLLM behind FastAPI, with Redis caching, streaming, guardrails and Langfuse tracing. Report p50/p99 latency and cost per query.</li>
+</ul>
+<p><strong>Project 2 (weeks 6–7): build a mini vLLM inference engine from scratch, in PyTorch.</strong></p>
+<ul>
+<li>Scope it to 2 weeks with a small open model (Qwen 0.5–1.5B or similar) on one GPU.</li>
+<li>Core pieces: a KV cache, paged attention with a block manager, continuous batching, a simple scheduler (prefill vs decode), and streaming through FastAPI.</li>
+<li>Benchmark against plain Hugging Face <code>generate</code> and against real vLLM: throughput (tokens/s), p50/p99 latency and GPU memory at different batch sizes.</li>
+<li>Stretch goals if time allows: prefix caching, or int8 quantization.</li>
+<li>Study open-source references like nano-vLLM, but write your own code and document every design trade-off. Interviewers will dig into exactly that.</li>
+<li>Write it up as a blog post: "What I learned building a mini vLLM". It doubles as your best answer to the LLM-internals questions.</li>
+</ul>
+<p>Put each project on GitHub with a clean README, an architecture diagram and a 2-minute demo video, and write one LinkedIn post per project.</p>
+<h2 id="getting-interviews-and-negotiating-from-18-to-3540">Getting interviews, and negotiating from 18 to 35–40</h2>
+<p>Referrals and a reframed resume get you interviews. Competing offers get you the number.</p>
+<p><strong>Resume:</strong></p>
+<ul>
+<li>Headline: "Software Engineer, Backend and ML Systems". Don't call yourself "aspiring".</li>
+<li>Rewrite your backend bullets around data and scale: pipelines, events per second, latency, any rules engines or ranking logic you built. Many backend systems are ML-adjacent.</li>
+<li>Put the two projects in a "Selected ML Projects" section above education, with metrics and GitHub links.</li>
+<li>One page. Mirror the keywords from each job description, since ATS filters look for them.</li>
+</ul>
+<p><strong>Applications (from week 6):</strong></p>
+<ul>
+<li>Aim for <strong>60–80 targeted applications</strong> in total, more than half through referrals. Ask ex-colleagues now at your target companies, and message people on LinkedIn with a 3-line note and your project link.</li>
+<li>Use Instahyre, Hirist, LinkedIn and Naukri. Put the role titles from the market section into job alerts.</li>
+<li>Track every application in a simple sheet: company, role, referrer, stage, next step.</li>
+</ul>
+<p><strong>Negotiation:</strong></p>
+<ul>
+<li>Never reveal your current 18 LPA as your anchor. Give an <em>expected</em> figure instead: "I'm looking at 40–45 LPA fixed, based on the market for ML engineering roles."</li>
+<li>Time your loops so offers land together. Instahyre notes that a competing offer from one product company can win a 25–40% bump elsewhere (<a target="_blank" rel="noopener" href="https://resources.instahyre.com/blog/data-scientist-salary-in-india/">source</a>).</li>
+<li>Negotiate the <strong>fixed base</strong> first. Joining bonuses usually carry clawbacks, and next year's hike compounds on the base. Recruiters tend to quote mid-band, so ask for the top.</li>
+<li>Count RSUs or ESOPs separately, and compare offers on fixed pay plus first-year vested value.</li>
+</ul>
+<p>I'm not a financial advisor. Treat the comp figures here as market data to support your own decisions.</p>
+<h2 id="outreach-playbook-how-to-reach-companies-and-when">Outreach playbook: how to reach companies, and when</h2>
+<p>Start warming up your network in <strong>week 1</strong>, even though applications only go out from week 5. Referrals take 2–3 weeks to turn into interview calls.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Week 1 (Dec 1–7)</td>
+<td>Update LinkedIn: headline "Backend &amp; GenAI Engineer · FastAPI · vLLM · Agentic AI", an About section, and your skills. Set Open to Work to recruiters only. Create profiles on Instahyre, Hirist, Naukri, Cutshort, Wellfound and Uplers.</td>
+</tr>
+<tr>
+<td>Week 2</td>
+<td>Build a target list of 40 companies in a sheet (Tier A: 15 dream companies, Tier B: 25 realistic ones). For each, find 2–3 people on LinkedIn: an AI/ML engineer, an engineering manager and a recruiter. Use your Accenture and current colleagues first.</td>
+</tr>
+<tr>
+<td>Weeks 2–4</td>
+<td>Warm-up: comment on posts by engineers at target companies, and post 1 short technical note a week (vLLM, KV cache, RAG evaluation). Don't ask for anything yet.</td>
+</tr>
+<tr>
+<td>Week 5</td>
+<td>Resume and Project 1 are ready. Send referral requests to Tier B first, so you get practice loops. Apply on portals at the same time.</td>
+</tr>
+<tr>
+<td>Weeks 6–8</td>
+<td>Referral requests to Tier A. 15–20 applications a week. Follow up once after 5–7 days, then move on.</td>
+</tr>
+<tr>
+<td>Weeks 8–10</td>
+<td>Reply to recruiters within 24 hours. Cluster your final rounds within 2 weeks so offers land together.</td>
+</tr>
+<tr>
+<td>Weeks 11–12</td>
+<td>Negotiate using competing offers. Keep 2–3 loops alive until you sign.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Target list to start from</strong></p>
+<ul>
+<li>AI startups: Sarvam AI, Krutrim, Yellow.ai, Glance AI, Skit.ai, Haptik, Gupshup, Atlan, Sprinklr AI</li>
+<li>Unicorns: CRED, Zepto, Razorpay, PhonePe, Flipkart, Swiggy, Meesho, Groww, Zomato</li>
+<li>GCCs: Goldman Sachs, JPMC, Walmart Global Tech, American Express, Target, Salesforce, ServiceNow, Intuit</li>
+<li>Stretch: Microsoft, Google, Amazon, Uber, Adobe, Atlassian</li>
+</ul>
+<p><strong>Referral message (LinkedIn, under 300 characters)</strong></p>
+<blockquote>
+<p>Hi \&lt;name&gt;, I'm a backend engineer with 4 years' experience in FastAPI, vLLM serving and agentic AI. I saw the \&lt;role&gt; opening at \&lt;company&gt; (\&lt;job ID&gt;). Here's a RAG system I built: \&lt;GitHub link&gt;. Would you be open to referring me? I can send my resume.</p>
+</blockquote>
+<p><strong>Recruiter / cold email</strong></p>
+<blockquote>
+<p>Subject: GenAI Engineer, 4 years, vLLM + RAG in production</p>
+<p>Hi \&lt;name&gt;, I'm applying for \&lt;role&gt;. In my current role I serve LLMs with vLLM behind FastAPI on AWS, and at Accenture I built agentic AI features. My recent project \&lt;one-line result with a metric&gt;. Resume and GitHub attached. Could we talk this week?</p>
+</blockquote>
+<p><strong>Daily habit (15 minutes, in your morning slot from week 5):</strong> 3 applications or referral requests, plus 1 follow-up. Log everything in the tracker sheet.</p>
+<p><strong>Channels, ranked by response rate:</strong> employee referrals, then recruiter InMail or recruiters reaching out to you on Instahyre or Hirist, then the company careers page, then easy-apply portals.</p>
+<p><strong>Notice period: 2 months.</strong> If you sign around Feb 21, you'd join around late April. Say "60 days, negotiable to about 45" in recruiter calls, and ask your current manager early about an early release. Some startups want people within 30–45 days, so they may offer a buyout. Don't resign before the signed offer letter and a background-check confirmation.</p>
+<h2 id="weekly-learning-plan-with-resources-and-self-scores">Weekly learning plan with resources and self-scores</h2>
+<p>Each week lists exactly what to learn, the best resource for it, and a "done when" test. Every Sunday, score yourself 0–5 against that test (0 = not started, 3 = can explain it with notes, 5 = can teach it or answer interview follow-ups cold). Anything below 3 rolls into next week's morning slots.</p>
+<div class="tw"><table class="learn">
+<thead>
+<tr>
+<th>Week</th>
+<th>What to learn</th>
+<th>Best resources</th>
+<th>Done when</th>
+<th>Self-score (0–5)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · Dec 1–7</td>
+<td>Probability, distributions, CLT, confidence intervals, hypothesis tests, p-values, power; A/B testing basics</td>
+<td>StatQuest statistics playlist; Khan Academy Statistics; <em>Trustworthy Online Controlled Experiments</em> (Kohavi) ch. 1–4</td>
+<td>You can design an A/B test with sample size and explain a p-value without jargon</td>
+<td class="edit" contenteditable="true" data-key="score-1-4" data-default=""></td>
+</tr>
+<tr>
+<td>2 · Dec 8–14</td>
+<td>Linear/logistic regression derivations, gradient descent, bias–variance, L1/L2, trees, random forest, XGBoost, metrics (ROC/PR-AUC, calibration), imbalance; PyTorch basics</td>
+<td><em>An Introduction to Statistical Learning</em> ch. 3, 4, 8; StatQuest ML playlist; official PyTorch "Learn the Basics" tutorial</td>
+<td>You can derive logistic loss on paper and write a PyTorch training loop from memory</td>
+<td class="edit" contenteditable="true" data-key="score-2-4" data-default=""></td>
+</tr>
+<tr>
+<td>3 · Dec 15–21</td>
+<td>Analytical SQL (window functions, CTEs, cohorts, funnels); LLM internals revision: attention, MHA/GQA, KV cache, paged attention, batching, quantization, speculative decoding</td>
+<td>DataLemur and StrataScratch (30 problems); Karpathy "Let's build GPT"; Jay Alammar "The Illustrated Transformer"; vLLM PagedAttention paper (Kwon et al., 2023)</td>
+<td>You can whiteboard how vLLM serves one request end to end</td>
+<td class="edit" contenteditable="true" data-key="score-3-4" data-default=""></td>
+</tr>
+<tr>
+<td>4 · Dec 22–28</td>
+<td>Advanced RAG: chunking, hybrid search (BM25 + embeddings), rerankers, query rewriting; start Project 1</td>
+<td>DeepLearning.AI short courses (Advanced Retrieval for AI, Building and Evaluating Advanced RAG); Pinecone Learn RAG guides; Chip Huyen <em>AI Engineering</em> ch. 6</td>
+<td>Project 1 retrieval pipeline runs with hybrid search and a reranker</td>
+<td class="edit" contenteditable="true" data-key="score-4-4" data-default=""></td>
+</tr>
+<tr>
+<td>5 · Dec 29–Jan 4</td>
+<td>RAG evaluation (recall@k, faithfulness, LLM-as-judge), guardrails, tracing; serve Project 1 on vLLM + FastAPI; resume final</td>
+<td>RAGAS docs; Langfuse docs; <em>AI Engineering</em> ch. 3–4 (evaluation); Hamel Husain's blog posts on LLM evals</td>
+<td>Project 1 is deployed with an eval report, latency and cost numbers; resume sent to 2 people for review</td>
+<td class="edit" contenteditable="true" data-key="score-5-4" data-default=""></td>
+</tr>
+<tr>
+<td>6 · Jan 5–11</td>
+<td>Mini vLLM part 1: KV cache, block manager, paged attention in PyTorch</td>
+<td>vLLM paper and docs; nano-vLLM repo (read only, don't copy); Hugging Face "KV cache" and "LLM inference optimization" blog posts</td>
+<td>Your engine generates text with a paged KV cache on a small model</td>
+<td class="edit" contenteditable="true" data-key="score-6-4" data-default=""></td>
+</tr>
+<tr>
+<td>7 · Jan 12–18</td>
+<td>Mini vLLM part 2: continuous batching, scheduler, streaming, benchmarks; LLM system design basics</td>
+<td>Orca paper (continuous batching); Anyscale blog "Continuous batching for LLM inference"; <em>Designing Machine Learning Systems</em> (Huyen) ch. 1–2, 7</td>
+<td>Benchmark table vs HF <code>generate</code> and vLLM is in your README; blog post published</td>
+<td class="edit" contenteditable="true" data-key="score-7-4" data-default=""></td>
+</tr>
+<tr>
+<td>8 · Jan 19–25</td>
+<td>GenAI interview drill: RAG vs fine-tuning, LoRA/QLoRA, DPO, hallucination, agents (ReAct, tool calling), cost and latency trade-offs</td>
+<td><em>AI Engineering</em> ch. 7 (fine-tuning); LoRA and DPO papers (abstract + method sections); Anthropic "Building effective agents" post; 2 mock interviews</td>
+<td>You can answer 30 common GenAI questions out loud in 2 minutes each</td>
+<td class="edit" contenteditable="true" data-key="score-8-4" data-default=""></td>
+</tr>
+<tr>
+<td>9 · Jan 26–Feb 1</td>
+<td>ML and LLM system design: RAG assistant, agent platform, recommendations, fraud detection</td>
+<td><em>Machine Learning System Design Interview</em> (Aminian &amp; Xu); <em>Designing Machine Learning Systems</em>; Chip Huyen's blog</td>
+<td>4 timed 45-minute designs, recorded and reviewed</td>
+<td class="edit" contenteditable="true" data-key="score-9-4" data-default=""></td>
+</tr>
+<tr>
+<td>10 · Feb 2–8</td>
+<td>Weak-spot repair from mock feedback; company-specific prep for top-tier loops</td>
+<td>Glassdoor, LeetCode Discuss, Interview Query write-ups for each company; <em>Ace the Data Science Interview</em> for stats/ML gaps</td>
+<td>No topic below 3 on your scorecard</td>
+<td class="edit" contenteditable="true" data-key="score-10-4" data-default=""></td>
+</tr>
+<tr>
+<td>11 · Feb 9–15</td>
+<td>Final loops; behavioural stories (STAR), "why the switch" pitch</td>
+<td>Your own 5 STAR stories; Exponent or Pramp behavioural mocks</td>
+<td>You can tell every story in under 2 minutes with a metric</td>
+<td class="edit" contenteditable="true" data-key="score-11-4" data-default=""></td>
+</tr>
+<tr>
+<td>12 · Feb 16–21</td>
+<td>Negotiation and closing</td>
+<td>Levels.fyi and AmbitionBox for each company; the negotiation section of this doc</td>
+<td>Signed offer at 25 LPA or above</td>
+<td class="edit" contenteditable="true" data-key="score-12-4" data-default=""></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Running every week, in the morning slot:</strong> 2 LeetCode mediums or SQL problems a day (NeetCode 150 list, DataLemur), plus 15 minutes of outreach from week 5.</p>
+<p><strong>Scoring rule:</strong> average the week's score. 4+ means move on, 3 means move on but revise in the mornings, below 3 means repeat the weak topic before adding anything new.</p>
+<h2 id="resources-and-weekly-scorecard">Resources and weekly scorecard</h2>
+<p>Use a few focused resources and stop collecting courses. You've already done the online-course phase.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Resource</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Statistics and ML intuition</td>
+<td>StatQuest (YouTube); <em>An Introduction to Statistical Learning</em> (free PDF)</td>
+</tr>
+<tr>
+<td>Experimentation</td>
+<td><em>Trustworthy Online Controlled Experiments</em> (Kohavi et al.), chapters 1–4 and 17–22</td>
+</tr>
+<tr>
+<td>Interview question banks</td>
+<td><em>Ace the Data Science Interview</em>; DataLemur (SQL and stats); StrataScratch</td>
+</tr>
+<tr>
+<td>ML system design</td>
+<td><em>Designing Machine Learning Systems</em> (Chip Huyen); <em>Machine Learning System Design Interview</em> (Aminian &amp; Xu)</td>
+</tr>
+<tr>
+<td>Deep learning and LLMs</td>
+<td>Karpathy's "Neural Networks: Zero to Hero"; <em>AI Engineering</em> (Chip Huyen); DeepLearning.AI short courses on RAG and evaluation</td>
+</tr>
+<tr>
+<td>Company-specific prep</td>
+<td>Glassdoor, LeetCode Discuss and Interview Query write-ups for each company on your list</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Weekly scorecard.</strong> Fill it in every Sunday. If you miss two weeks in a row, cut scope, not sleep.</p>
+<div class="tw"><table class="card">
+<thead>
+<tr>
+<th>Week</th>
+<th>Study hours (target 25)</th>
+<th>LeetCode + SQL solved (target 15)</th>
+<th>Project milestone</th>
+<th>Applications sent</th>
+<th>Interviews</th>
+<th>Mock score / notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td class="edit" contenteditable="true" data-key="card-1-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-1-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-1-3" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-1-4" data-default="0">0</td>
+<td class="edit" contenteditable="true" data-key="card-1-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-1-6" data-default=""></td>
+</tr>
+<tr>
+<td>2</td>
+<td class="edit" contenteditable="true" data-key="card-2-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-2-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-2-3" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-2-4" data-default="0">0</td>
+<td class="edit" contenteditable="true" data-key="card-2-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-2-6" data-default=""></td>
+</tr>
+<tr>
+<td>3</td>
+<td class="edit" contenteditable="true" data-key="card-3-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-3-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-3-3" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-3-4" data-default="0">0</td>
+<td class="edit" contenteditable="true" data-key="card-3-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-3-6" data-default=""></td>
+</tr>
+<tr>
+<td>4</td>
+<td class="edit" contenteditable="true" data-key="card-4-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-4-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-4-3" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-4-4" data-default="0">0</td>
+<td class="edit" contenteditable="true" data-key="card-4-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-4-6" data-default=""></td>
+</tr>
+<tr>
+<td>5</td>
+<td class="edit" contenteditable="true" data-key="card-5-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-5-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-5-3" data-default="P1 deployed">P1 deployed</td>
+<td class="edit" contenteditable="true" data-key="card-5-4" data-default="0">0</td>
+<td class="edit" contenteditable="true" data-key="card-5-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-5-6" data-default=""></td>
+</tr>
+<tr>
+<td>6</td>
+<td class="edit" contenteditable="true" data-key="card-6-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-6-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-6-3" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-6-4" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-6-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-6-6" data-default=""></td>
+</tr>
+<tr>
+<td>7</td>
+<td class="edit" contenteditable="true" data-key="card-7-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-7-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-7-3" data-default="P2 evaluated">P2 evaluated</td>
+<td class="edit" contenteditable="true" data-key="card-7-4" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-7-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-7-6" data-default=""></td>
+</tr>
+<tr>
+<td>8</td>
+<td class="edit" contenteditable="true" data-key="card-8-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-8-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-8-3" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-8-4" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-8-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-8-6" data-default=""></td>
+</tr>
+<tr>
+<td>9</td>
+<td class="edit" contenteditable="true" data-key="card-9-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-9-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-9-3" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-9-4" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-9-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-9-6" data-default=""></td>
+</tr>
+<tr>
+<td>10</td>
+<td class="edit" contenteditable="true" data-key="card-10-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-10-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-10-3" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-10-4" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-10-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-10-6" data-default=""></td>
+</tr>
+<tr>
+<td>11</td>
+<td class="edit" contenteditable="true" data-key="card-11-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-11-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-11-3" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-11-4" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-11-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-11-6" data-default=""></td>
+</tr>
+<tr>
+<td>12</td>
+<td class="edit" contenteditable="true" data-key="card-12-1" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-12-2" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-12-3" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-12-4" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-12-5" data-default=""></td>
+<td class="edit" contenteditable="true" data-key="card-12-6" data-default=""></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://resources.instahyre.com/blog/data-scientist-salary-in-india/">Instahyre: Data Scientist salary in India 2026</a></li>
+<li><a target="_blank" rel="noopener" href="https://resources.instahyre.com/?p=6997">Instahyre: AI/ML Engineer salary in India 2026</a></li>
+<li><a target="_blank" rel="noopener" href="https://leetcode.com/discuss/post/6740402/flipkart-data-scientist-2-interview-by-a-is2i/">LeetCode: Flipkart Data Scientist 2 interview experience</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.interviewquery.com/guides/flipkart-data-scientist">Interview Query: Flipkart Data Scientist guide</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.glassdoor.com/Interview/Swiggy-Interview-E952680-RVW25694400.htm">Glassdoor: Swiggy Data Scientist interview</a></li>
+<li>Job postings linked in the job-requirements table above (2026, Bengaluru)</li>
+</ul>
+<p class="note">Your ticks, self-scores and scorecard entries are saved in this browser only. They don't sync between devices.</p>
+</main>
+</div>
+<script>
+(function(){
+  var store={get:function(k){try{return localStorage.getItem('plan:'+k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem('plan:'+k,v)}catch(e){}},del:function(k){try{localStorage.removeItem('plan:'+k)}catch(e){}}};
+  var boxes=[].slice.call(document.querySelectorAll('li.task input'));
+  function progress(){var d=boxes.filter(function(b){return b.checked}).length;document.getElementById('pcount').textContent=d+' / '+boxes.length;document.getElementById('pbar').style.width=(boxes.length?d/boxes.length*100:0)+'%'}
+  boxes.forEach(function(b){b.checked=store.get(b.dataset.key)==='1';b.parentNode.classList.toggle('done',b.checked);b.addEventListener('change',function(){store.set(b.dataset.key,b.checked?'1':'0');b.parentNode.classList.toggle('done',b.checked);progress()})});
+  var cells=[].slice.call(document.querySelectorAll('td.edit'));
+  cells.forEach(function(c){var v=store.get(c.dataset.key);if(v!==null)c.textContent=v;c.addEventListener('input',function(){store.set(c.dataset.key,c.textContent)});c.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();c.blur()}})});
+  progress();
+  document.getElementById('reset').addEventListener('click',function(){if(!confirm('Clear all ticks and scores saved in this browser?'))return;boxes.forEach(function(b){store.del(b.dataset.key);b.checked=false;b.parentNode.classList.remove('done')});cells.forEach(function(c){store.del(c.dataset.key);var t=document.createElement('textarea');t.innerHTML=c.dataset.default;c.textContent=t.value});progress()});
+  var links=[].slice.call(document.querySelectorAll('nav a'));var heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+  function spy(){var y=window.scrollY+80,cur=0;heads.forEach(function(h,i){if(h&&h.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('active',i===cur)})}
+  window.addEventListener('scroll',spy,{passive:true});spy();
+})();
+</script>
+</body>
+</html>
